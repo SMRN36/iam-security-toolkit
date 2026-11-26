@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Timestamp Converter | IAM Security Toolkit</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/tools.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Unix Timestamp Converter</h1>
+        <p>Convert Unix timestamps into readable dates.</p>
+    </header>
+
+    <main class="tool-container">
+
+        <a href="/" class="back-link">
+            &larr; Back to Dashboard
+        </a>
+
+        <section class="panel">
+
+            <label for="timestamp-input">
+                Unix Timestamp
+            </label>
+
+            <input type="number"
+                   id="timestamp-input"
+                   placeholder="Enter Unix timestamp">
+
+            <label for="timestamp-unit">Timestamp Unit</label>
+
+            <select id="timestamp-unit">
+                <option value="seconds">Seconds</option>
+                <option value="milliseconds">Milliseconds</option>
+            </select>
+
+            <div class="button-group">
+
+                <button id="convert-btn">Convert</button>
+
+                <button id="current-btn" class="secondary">
+                    Current Timestamp
+                </button>
+
+                <button id="clear-btn" class="secondary">
+                    Clear
+                </button>
+
+            </div>
+
+            <p id="message" class="message"
+               aria-live="polite"></p>
+
+        </section>
+
+        <section class="panel">
+            <h3>Conversion Result</h3>
+
+            <pre id="timestamp-result"
+                 class="result-box">No data</pre>
+        </section>
+
+    </main>
+
+    <script src="/js/timestamp.js"></script>
+
+</body>
+</html>

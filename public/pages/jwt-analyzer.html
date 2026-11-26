@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>JWT Analyzer | IAM Security Toolkit</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/tools.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>JWT Analyzer</h1>
+        <p>Decode and inspect JSON Web Tokens.</p>
+    </header>
+
+    <main class="tool-container">
+
+        <a href="/" class="back-link">
+            &larr; Back to Dashboard
+        </a>
+
+        <div class="notice">
+            Tokens are processed locally in your browser.
+            Decoding does not verify the token's signature.
+        </div>
+
+        <section class="panel">
+
+            <label for="jwt-input">Encoded JWT Token</label>
+
+            <textarea id="jwt-input"
+                placeholder="Paste your JWT token here..."
+                spellcheck="false"
+                autocomplete="off"></textarea>
+
+            <div class="button-group">
+                <button id="decode-btn">Decode JWT</button>
+
+                <button id="sample-btn" class="secondary">
+                    Load Sample
+                </button>
+
+                <button id="clear-btn" class="secondary">
+                    Clear
+                </button>
+            </div>
+
+            <p id="message" class="message"
+               aria-live="polite"></p>
+
+        </section>
+
+        <div class="result-grid">
+
+            <section class="panel">
+                <h3>Decoded Header</h3>
+                <pre id="jwt-header" class="result-box">No data</pre>
+            </section>
+
+            <section class="panel">
+                <h3>Decoded Payload</h3>
+                <pre id="jwt-payload" class="result-box">No data</pre>
+            </section>
+
+        </div>
+
+        <section class="panel">
+            <h3>Token Analysis</h3>
+            <pre id="jwt-analysis" class="result-box">No data</pre>
+        </section>
+
+    </main>
+
+    <script src="/js/jwt.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>GUID Generator | IAM Security Toolkit</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/tools.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GUID Generator</h1>
+        <p>Generate random UUID version 4 identifiers.</p>
+    </header>
+
+    <main class="tool-container">
+
+        <a href="/" class="back-link">
+            &larr; Back to Dashboard
+        </a>
+
+        <section class="panel">
+
+            <label for="guid-count">
+                Number of GUIDs (1 - 100)
+            </label>
+
+            <input type="number"
+                   id="guid-count"
+                   min="1"
+                   max="100"
+                   value="1">
+
+            <div class="checkbox-group">
+
+                <label>
+                    <input type="checkbox" id="uppercase">
+                    Uppercase
+                </label>
+
+                <label>
+                    <input type="checkbox" id="braces">
+                    Include braces
+                </label>
+
+                <label>
+                    <input type="checkbox" id="no-hyphens">
+                    Remove hyphens
+                </label>
+
+            </div>
+
+            <div class="button-group">
+
+                <button id="generate-btn">
+                    Generate GUID
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="panel">
+
+            <label for="guid-output">
+                Generated GUIDs
+            </label>
+
+            <textarea id="guid-output" readonly></textarea>
+
+            <div class="button-group">
+
+                <button id="copy-btn">Copy All</button>
+
+                <button id="clear-btn" class="secondary">
+                    Clear
+                </button>
+
+            </div>
+
+            <p id="message" class="message"
+               aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+    <script src="/js/guid.js"></script>
+
+</body>
+</html>
